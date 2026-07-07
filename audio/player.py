@@ -1,7 +1,6 @@
 from PySide6.QtCore import QUrl
 from PySide6.QtMultimedia import QMediaPlayer, QAudioOutput
 
-
 class AudioPlayer:
 
     def __init__(self):
@@ -27,3 +26,5 @@ class AudioPlayer:
 
     def duration(self):
         return self.player.duration()
+    
+
